@@ -1,3 +1,81 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Whisper-WebUI Premium: Speech to Text and Subtitle Generator
+
+**Turn video and audio into SRT subtitles and transcripts in 100 languages on your own PC. A lecture of 1 hour 29 minutes took 32 seconds on an RTX 5090.**
+
+<a href="https://www.patreon.com/posts/145395299"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Whisper-WebUI Premium: Fast Speech to Text Transcription App, 1-Click"></a>
+<a href="https://furkangozukara.com/apps/whisper-webui-premium-fast-speech-to-text-transcription-app-1-click/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=yzNhkC3aQuA"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Whisper-WebUI Premium: Fast Speech to Text Transcription App, 1-Click](https://www.patreon.com/posts/145395299)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [jhj0517/Whisper-WebUI](https://github.com/jhj0517/Whisper-WebUI)
+
+Whisper-WebUI Premium is the SECourses transcription app, developed from the Whisper-WebUI project by jhj0517. It runs Whisper, Insanely Fast Whisper and NVIDIA Canary-Qwen 2.5B behind one page and writes subtitle files for editors, YouTube and course platforms.
+
+Members install it with one batch file on Windows or with the scripts for RunPod, SimplePod, Massed Compute and Linux. The installer clones this repository, and each model downloads the first time you pick it.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=yzNhkC3aQuA"><img src="https://img.youtube.com/vi/yzNhkC3aQuA/maxresdefault.jpg" width="100%" alt="An Easy Way to Get SRT Subtitles From Your Videos on Windows: Whisper-WebUI Premium"></a><br><a href="https://www.youtube.com/watch?v=yzNhkC3aQuA"><b>An Easy Way to Get SRT Subtitles From Your Videos on Windows: Whisper-WebUI Premium</b></a><br><a href="https://furkangozukara.com/videos/turn-any-video-into-subtitles-in-seconds-on-your-pc-whisper-webui/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=4lAk6sf1qF8"><img src="https://img.youtube.com/vi/4lAk6sf1qF8/maxresdefault.jpg" width="100%" alt="Huge Subtitle Upgrade: Canary Qwen 2.5B Speech-to-Text App With SRT, VTT, TXT, TSV, LRC"></a><br><a href="https://www.youtube.com/watch?v=4lAk6sf1qF8"><b>Huge Subtitle Upgrade: Canary Qwen 2.5B Speech-to-Text App With SRT, VTT, TXT, TSV, LRC</b></a><br><a href="https://furkangozukara.com/videos/the-new-best-ai-subtitle-model-canary-qwen-2-5b-tested-against/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=hzKSt5WUAm0"><img src="https://img.youtube.com/vi/hzKSt5WUAm0/maxresdefault.jpg" width="100%" alt="AI Song Remix on Your Own PC With Zero Watermarks: ACE-Step 1.5 XL Full Remix Guide"></a><br><a href="https://www.youtube.com/watch?v=hzKSt5WUAm0"><b>AI Song Remix on Your Own PC With Zero Watermarks: ACE-Step 1.5 XL Full Remix Guide</b></a><br><a href="https://furkangozukara.com/videos/the-ultimate-local-ai-update-just-dropped-ace-step-1-5-paints-undo/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Whisper-WebUI Premium: Fast Speech to Text Transcription App, 1-Click](https://furkangozukara.com/apps/whisper-webui-premium-fast-speech-to-text-transcription-app-1-click/): Whisper-WebUI Premium turns video or audio into subtitles in 100 languages; its INT8 engine transcribed a 1 hour 29 minute lecture in 32 seconds.
+- [Whisper-WebUI Premium Guide: Transcribe 10 Minutes in 4 Seconds](https://furkangozukara.com/apps/whisper-webui-premium-guide-transcribe-10-minutes-in-4-seconds/): Whisper-WebUI Premium turns video and audio into subtitles and transcripts on Windows; this full guide covers 3 engines, 6 export formats and batch folders.
+- [Local ElevenLabs Alternative: Voice Cloning, TTS, Transcription and AI Music on Your Own GPU](https://furkangozukara.com/guides/elevenlabs-alternative-local-voice-cloning-tts/): Looking for an ElevenLabs alternative? Run voice cloning, offline text to speech, transcription, music and lip sync locally on your own GPU. Apps and speeds.
+- [RTX 5090 vs 4090 vs 3090 Ti: Measured AI Speeds for Video, Image, Training and Speech](https://furkangozukara.com/guides/gpu-benchmarks-rtx-5090-4090-3090-ai-speeds/): RTX 5090 AI benchmark from real tutorial runs: Wan 2.1, FLUX, LoRA training, Whisper and TTS speeds on RTX 5090, 4090, 3090 Ti, 3060 and cloud GPUs.
+- [AI Text to Speech (TTS), Voice Cloning & Speech to Text Tutorials](https://furkangozukara.com/playlists/tts-tutorials/): Generate natural speech from text and clone a voice from a short sample on your own PC.
+- [Voice, Text-to-Speech, Transcription and Music AI](https://furkangozukara.com/topics/voice-tts-music/): Ultimate TTS and voice cloning, IndexTTS, RVC, Whisper-WebUI transcription, ACE-Step and LeVo song generators, MMAudio and other audio apps.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Canary Qwen 2.5B vs Whisper: Open Source Subtitle Generator Full Guide](https://www.patreon.com/posts/157132374)**: Canary Qwen 2.5B in the Whisper-WebUI Premium app reached 5.91% WER and up to 46x real-time speed, ahead of Whisper Large V3 for English subtitles. ([guide](https://furkangozukara.com/apps/canary-qwen-2-5b-vs-whisper-open-source-subtitle-generator-full-guide/))
+- **[Ultimate TTS: Voice Cloning & Training App With IndexTTS 2.5 & OmniVoice](https://www.patreon.com/posts/139297407)**: Ultimate Text to Speech Generator clones any voice from a short clip and trains your own voice; IndexTTS 2.5 made 31 s of speech in 18 s on an RTX 5090. ([guide](https://furkangozukara.com/apps/ultimate-tts-voice-cloning-training-app-with-indextts-2-5-omnivoice/))
+- **[SECourses Video Captioner Pro: 1-Click Video, Image & Audio Captions](https://www.patreon.com/posts/168757767)**: SECourses Video Captioner Pro captions video, images and sound, transcribes speech with Whisper and builds training datasets using 21 checkpoint variants. ([guide](https://furkangozukara.com/apps/secourses-video-captioner-pro-1-click-video-image-audio-captions/))
+
+## ❓ Questions and answers
+
+**Where do I get the Whisper-WebUI Premium installer?**
+
+The current zip file is on the [Whisper-WebUI Premium post on Patreon](https://www.patreon.com/posts/145395299).
+
+**How can I make SRT subtitles from a video on my own computer?**
+
+Load the video in the File tab, keep the best-quality preset, tick SRT and click Generate Subtitle File. The app also writes WebVTT, TXT, LRC, JSON and TSV.
+
+**Is Canary-Qwen 2.5B better than Whisper?**
+
+For English it is faster and had fewer word errors in our tests: 5.62% against 7.22% for Whisper large-v3 with our INT8 models. Whisper covers 100 languages, so use it for everything else.
+
+**Can it transcribe YouTube videos and whole folders?**
+
+Yes. The app accepts YouTube links and channels, batch folders with subfolders, and live microphone recordings.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 # Whisper-WebUI Premium made for SECourses Patreon followers only : https://www.patreon.com/posts/145395299
 
 **Whisper-WebUI Premium turns any video or audio into accurate subtitles and transcripts on your own PC.** On an RTX 5090, our own INT8 ConvRot engine transcribed a 1 hour 29 minute lecture in 32 seconds. Every setting comes ready with researched best-quality presets. Below you will see every feature with real screenshots from the app.
